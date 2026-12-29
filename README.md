@@ -1,12 +1,12 @@
-# From student records to a Python dashboard
+# Python coursework · Student records and data analysis
 
-I started with a simple question. If a student scores 85 in Python and 95 in Maths, how should a program store those marks and report the result? The first version calculates an average of **90**. The next three explore how to organise, save and reload the records. The final project looks at patterns across a sample class.
+These five assignments follow one question. If a student scores 85 in Python and 95 in Maths, how should a program store those marks and report the result? The first version calculates an average of **90**. The next three explore how to organise, save and reload the records. The final project looks at patterns across a sample class.
 
 **[Explore the dashboard](https://github.com/Kabir0796/python-project-5)** · [Read the Python code](https://github.com/Kabir0796/python-project-5/blob/main/analytics_dashboard.py) · [View the tests](https://github.com/Kabir0796/python-project-5/blob/main/test_cli.py)
 
 [![Charts from the eight-row demo showing subject averages, grade distribution, mark frequencies and semester comparisons](https://raw.githubusercontent.com/Kabir0796/python-project-5/main/docs/overview.png)](https://github.com/Kabir0796/python-project-5)
 
-## Five projects, one theme
+## Assignment guide
 
 | Project | What to try | Main concepts |
 | --- | --- | --- |
